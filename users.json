@@ -1,0 +1,17 @@
+{
+    "1001": {
+        "name": "Arun",
+        "language": "en",
+        "balance": 5000
+    },
+    "FP102": {
+        "name": "Ravi",
+        "language": "ta",
+        "balance": 7000
+    },
+    "FP103": {
+        "name": "Raj",
+        "language": "hi",
+        "balance": 6500
+    }
+}
